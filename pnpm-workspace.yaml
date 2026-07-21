@@ -1,0 +1,6 @@
+allowBuilds:
+  sharp: true
+onlyBuiltDependencies:
+  - sharp
+  - "@next/swc-darwin-arm64"
+  - esbuild
